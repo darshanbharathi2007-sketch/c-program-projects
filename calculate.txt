@@ -1,0 +1,31 @@
+#include <stdio.h>
+#include<math.h>
+void main()
+{
+    int n1,n2,choice,r;
+    float pi=3.14,result;
+    printf("enter the 2 number:");
+    scanf("%d %d",&n1,&n2);
+    printf("press 1 for addition 2 for subtraction 3 for mulitplication 4 for division 5 for perimeter of circle:");
+    scanf("%d",&choice);
+    if(choice==1){
+        result=n1+n2;
+        printf("addition of two number : %f",result);
+    }else if(choice==2){
+        result=n1-n2;
+        printf("subtraction of two number:%f",result);
+    }else if(choice==3){
+        result=n1*n2;
+        printf("mulitplication of two number:%f",result);
+    }else if(choice==4){
+        result=n1/n2;
+        printf("division of two number:%f",result);
+    }else if (choice==5){
+    printf("enter the value of r:");
+    scanf("%d",&r);
+    result=2*pi*r;
+    printf("perimeter of the circle:%f",result);}
+    else{
+        printf("invalid");
+    }
+}
